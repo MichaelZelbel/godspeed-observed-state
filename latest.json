@@ -1,24 +1,41 @@
 {
   "status": "ok",
   "link": "https://observedstate.com/en/",
-  "checked_utc": "2026-11-30T01:58:31Z",
+  "checked_utc": "2026-11-30T11:45:56Z",
   "source": "Observed State, by Angel Cabrera",
   "sources": {
     "adsb": {
-      "calculado_utc": "2026-11-29T19:35:41+00:00",
+      "calculado_utc": "2026-11-30T07:33:41+00:00",
       "fetch": "changed"
     },
     "ioda": {
-      "calculado_utc": "2026-11-26T10:14:26+00:00",
-      "fetch": "unchanged"
+      "calculado_utc": "2026-11-30T05:14:04+00:00",
+      "fetch": "changed"
     },
     "usgs": {
-      "calculado_utc": "2026-11-30T01:33:58+00:00",
+      "calculado_utc": "2026-11-30T11:33:58+00:00",
       "fetch": "changed"
     }
   },
-  "line": "The observed state of the world: nothing to flag today.",
-  "count": 0,
-  "items": [],
-  "text": "The observed state of the world: nothing to flag today. https://observedstate.com/en/"
+  "line": "The observed state of the world: 4 things to flag today. Air traffic, at Denver; internet, in Egypt; a magnitude 7.4 earthquake (295 km ESE of Attu Station, Alaska); a magnitude 6.0 earthquake (287 km ESE of Attu Station, Alaska).",
+  "count": 4,
+  "items": [
+    {
+      "kind": "air",
+      "name": "Denver"
+    },
+    {
+      "kind": "internet",
+      "name": "Egypt"
+    },
+    {
+      "kind": "earthquake",
+      "name": "a magnitude 7.4 earthquake (295 km ESE of Attu Station, Alaska)"
+    },
+    {
+      "kind": "earthquake",
+      "name": "a magnitude 6.0 earthquake (287 km ESE of Attu Station, Alaska)"
+    }
+  ],
+  "text": "The observed state of the world: 4 things to flag today. Air traffic, at Denver; internet, in Egypt; a magnitude 7.4 earthquake (295 km ESE of Attu Station, Alaska); a magnitude 6.0 earthquake (287 km ESE of Attu Station, Alaska). https://observedstate.com/en/"
 }
