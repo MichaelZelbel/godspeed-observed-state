@@ -1,29 +1,24 @@
 {
   "status": "ok",
   "link": "https://observedstate.com/en/",
-  "checked_utc": "2026-12-01T21:23:19Z",
+  "checked_utc": "2026-12-02T17:30:48Z",
   "source": "Observed State, by Angel Cabrera",
   "sources": {
     "adsb": {
-      "calculado_utc": "2026-12-01T19:36:14+00:00",
+      "calculado_utc": "2026-12-02T14:36:15+00:00",
       "fetch": "changed"
     },
     "ioda": {
-      "calculado_utc": "2026-12-01T16:14:23+00:00",
+      "calculado_utc": "2026-12-02T13:14:58+00:00",
       "fetch": "changed"
     },
     "usgs": {
-      "calculado_utc": "2026-12-01T20:33:58+00:00",
+      "calculado_utc": "2026-12-02T16:33:58+00:00",
       "fetch": "changed"
     }
   },
-  "line": "The observed state of the world: 1 thing to flag today. Air traffic, at Los Angeles.",
-  "count": 1,
-  "items": [
-    {
-      "kind": "air",
-      "name": "Los Angeles"
-    }
-  ],
-  "text": "The observed state of the world: 1 thing to flag today. Air traffic, at Los Angeles. https://observedstate.com/en/"
+  "line": "The observed state of the world: nothing to flag today.",
+  "count": 0,
+  "items": [],
+  "text": "The observed state of the world: nothing to flag today. https://observedstate.com/en/"
 }
