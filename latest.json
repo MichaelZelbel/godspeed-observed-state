@@ -1,19 +1,19 @@
 {
   "status": "ok",
   "link": "https://observedstate.com/en/",
-  "checked_utc": "2026-12-11T12:05:41Z",
+  "checked_utc": "2026-12-12T05:56:20Z",
   "source": "Observed State, by Angel Cabrera",
   "sources": {
     "adsb": {
-      "calculado_utc": "2026-12-11T07:33:50+00:00",
+      "calculado_utc": "2026-12-12T02:34:01+00:00",
       "fetch": "changed"
     },
     "ioda": {
-      "calculado_utc": "2026-12-11T07:14:41+00:00",
+      "calculado_utc": "2026-12-12T04:15:08+00:00",
       "fetch": "changed"
     },
     "usgs": {
-      "calculado_utc": "2026-12-11T11:33:58+00:00",
+      "calculado_utc": "2026-12-12T05:33:58+00:00",
       "fetch": "changed"
     }
   },
